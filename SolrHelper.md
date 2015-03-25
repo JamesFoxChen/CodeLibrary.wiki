@@ -1,6 +1,7 @@
  public class SolrHelper
     {
-        /// <summary>
+      
+  /// <summary>
         /// solr查询
         /// </summary>
         /// <param name="query">查询字符串</param>
