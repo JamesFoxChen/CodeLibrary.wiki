@@ -1,0 +1,3 @@
+ApplicationFramework.Core.dll
+Microsoft.Practices.ServiceLocation.dll
+SolrNet.dll
