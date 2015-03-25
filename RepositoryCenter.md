@@ -1,4 +1,7 @@
-    public class RepositoryCenter : IRepositoryCenter
+using System.Data.Entity;
+using Autofac;    
+
+public class RepositoryCenter : IRepositoryCenter
     {
         private readonly IComponentContext _componentContext;
         protected readonly DbContext Context;
