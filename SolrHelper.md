@@ -1,4 +1,4 @@
-`    public class SolrHelper
+ public class SolrHelper
     {
         /// <summary>
         /// solr查询
@@ -381,4 +381,4 @@
             }
             return escapeCharStr.ToString();
         }
-    }`
+    }
